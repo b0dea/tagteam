@@ -1,0 +1,3 @@
+[mcp_servers.x]
+command = "x"
+forced_login_method = "chatgpt"
